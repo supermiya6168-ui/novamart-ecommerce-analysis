@@ -1,0 +1,6 @@
+customer_id,customer_name,city,state,customer_segment,total_orders,total_units,lifetime_value,avg_line_value,first_order_date,last_order_date
+CUST-10513,William Thomas,San Diego,CA,Premium,31,108,9451.27,141.06,2022-02-02,2024-11-24
+CUST-12663,Wei Nguyen,Portland,OR,Regular,28,115,9392.97,130.46,2022-01-12,2024-12-17
+CUST-10100,Paul Lewis,Dallas,TX,Regular,31,113,9320.85,124.28,2022-04-14,2024-12-13
+CUST-12929,Ingrid Ramirez,New York,NY,Regular,35,144,8721.95,111.82,2022-03-03,2024-12-28
+CUST-11471,Aisha Khan,Chicago,IL,Premium,31,108,8573.41,126.08,2022-04-03,2024-12-27

@@ -1,0 +1,16 @@
+# Database
+*.sql.bak
+*.dump
+
+# Power BI
+*.pbix
+*.pbit
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

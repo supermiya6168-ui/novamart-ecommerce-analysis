@@ -1,0 +1,4 @@
+customer_segment,unique_customers,total_orders,total_revenue,aov,revenue_per_customer
+Regular,5674,111937,23199569.24,207.26,4088.75
+Premium,1543,30417,6150268.36,202.20,3985.92
+VIP,783,15223,2988070.82,196.29,3816.18
